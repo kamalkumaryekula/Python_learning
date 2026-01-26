@@ -5,3 +5,5 @@ def factors(n):
             fact.append(i)
     return fact
 
+
+print(factors(12))
